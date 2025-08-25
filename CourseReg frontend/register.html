@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register a Course</title>
+    <style>
+        body {
+            background-color: black;
+            text-align: center;
+        }
+        form {
+            margin:auto;
+            padding: 20px;
+            width: 400px;
+            background-color: white;
+        }
+
+        input ,select ,button
+        {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+            font-size: medium;
+            cursor: pointer;
+        }
+        button:hover {
+           background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: yellow;">KickStart with an Exciting Course</h1>
+    <form action="http://localhost:8080/courses/registered" method="post">
+        <label for="name">Enter your Name:</label><br>
+        <input type="text" name="name"><br><br>
+        <label for="email">Enter your Email:</label><br>
+        <input type="email" name="email"><br><br>
+        <label for="name">Select a Course</label><br>
+        <select id="course" name="courseName">
+          <option value="Java Essentials">Java Essentials</option>
+          <option value="Python">Python</option>
+          <option value="SpringBoot">SpringBoot</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        
+    </form>
+</body>
+</html>
